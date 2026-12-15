@@ -1,0 +1,82 @@
+fact_id,subject,topic,fact,difficulty
+1,Computer Science,Python,Python is a high-level programming language,Easy
+2,Computer Science,Python,Python uses indentation to define code blocks,Easy
+3,Computer Science,Python,Python supports object-oriented programming,Medium
+4,Computer Science,Python,Python lists are mutable data structures,Easy
+5,Computer Science,Python,Python tuples are immutable sequences,Medium
+6,Computer Science,Python,Python dictionaries store key-value pairs,Easy
+7,Computer Science,Python,Python uses the def keyword to define functions,Easy
+8,Computer Science,Python,Python supports exception handling using try and except,Medium
+9,Computer Science,Python,Python generators produce values lazily using yield,Hard
+10,Computer Science,Python,Python decorators modify the behavior of functions,Hard
+11,Computer Science,DBMS,A primary key uniquely identifies each record in a table,Easy
+12,Computer Science,DBMS,A foreign key creates a relationship between tables,Easy
+13,Computer Science,DBMS,SQL is used to manage relational databases,Easy
+14,Computer Science,DBMS,Normalization reduces data redundancy,Medium
+15,Computer Science,DBMS,First Normal Form requires atomic attribute values,Medium
+16,Computer Science,DBMS,ACID stands for Atomicity Consistency Isolation Durability,Medium
+17,Computer Science,DBMS,Database indexes improve data retrieval speed,Medium
+18,Computer Science,DBMS,INNER JOIN returns matching rows from both tables,Easy
+19,Computer Science,DBMS,Database transactions should satisfy ACID properties,Hard
+20,Computer Science,DBMS,Two-phase locking is a concurrency control protocol,Hard
+21,Computer Science,Networking,HTTP is a protocol used for web communication,Easy
+22,Computer Science,Networking,IP addresses identify devices on a network,Easy
+23,Computer Science,Networking,DNS translates domain names into IP addresses,Easy
+24,Computer Science,Networking,TCP provides reliable data transmission,Medium
+25,Computer Science,Networking,UDP is a connectionless transport protocol,Medium
+26,Computer Science,Networking,HTTPS uses TLS to secure communication,Medium
+27,Computer Science,Networking,A router forwards packets between networks,Easy
+28,Computer Science,Networking,A subnet mask separates network and host portions of an IP address,Medium
+29,Computer Science,Networking,TCP uses sequence numbers to maintain ordered data delivery,Hard
+30,Computer Science,Networking,The OSI model contains seven layers,Easy
+31,Computer Science,Operating Systems,An operating system manages computer hardware and software resources,Easy
+32,Computer Science,Operating Systems,A process is a program in execution,Easy
+33,Computer Science,Operating Systems,Threads are smaller units of process execution,Medium
+34,Computer Science,Operating Systems,Virtual memory allows processes to use logical address spaces,Medium
+35,Computer Science,Operating Systems,Deadlock occurs when processes wait indefinitely for resources,Medium
+36,Computer Science,Operating Systems,Round Robin scheduling uses a fixed time quantum,Easy
+37,Computer Science,Operating Systems,Context switching saves and restores process states,Medium
+38,Computer Science,Operating Systems,Semaphores help coordinate concurrent processes,Hard
+39,Computer Science,Operating Systems,Page replacement algorithms select pages to remove from memory,Medium
+40,Computer Science,Operating Systems,Banker's algorithm is used for deadlock avoidance,Hard
+41,Computer Science,Data Structures,A stack follows the Last In First Out principle,Easy
+42,Computer Science,Data Structures,A queue follows the First In First Out principle,Easy
+43,Computer Science,Data Structures,An array stores elements in contiguous memory locations,Medium
+44,Computer Science,Data Structures,A linked list contains nodes connected using links,Easy
+45,Computer Science,Data Structures,A binary tree has at most two children per node,Easy
+46,Computer Science,Data Structures,Binary search requires sorted data,Easy
+47,Computer Science,Data Structures,Hash tables use hash functions to map keys to locations,Medium
+48,Computer Science,Data Structures,An AVL tree maintains height balance using rotations,Hard
+49,Computer Science,Data Structures,A heap is commonly used to implement priority queues,Medium
+50,Computer Science,Data Structures,Graph traversal can be performed using BFS and DFS,Medium
+51,Computer Science,Java,Java is a platform-independent programming language,Easy
+52,Computer Science,Java,Java source code is compiled into bytecode,Medium
+53,Computer Science,Java,The JVM executes Java bytecode,Easy
+54,Computer Science,Java,Java supports inheritance through the extends keyword,Easy
+55,Computer Science,Java,An interface defines a contract for implementing classes,Medium
+56,Computer Science,Java,Method overloading allows methods with different parameter lists,Medium
+57,Computer Science,Java,Method overriding provides a subclass implementation of an inherited method,Medium
+58,Computer Science,Java,Java garbage collection automatically reclaims unused objects,Medium
+59,Computer Science,Java,The final keyword can prevent method overriding,Hard
+60,Computer Science,Java,Java generics provide compile-time type safety for parameterized types,Hard
+61,Computer Science,Artificial Intelligence,Artificial intelligence enables machines to perform tasks requiring human-like intelligence,Easy
+62,Computer Science,Artificial Intelligence,Machine learning enables systems to learn from data,Easy
+63,Computer Science,Artificial Intelligence,Supervised learning uses labelled training data,Easy
+64,Computer Science,Artificial Intelligence,Unsupervised learning discovers patterns in unlabelled data,Medium
+65,Computer Science,Artificial Intelligence,Reinforcement learning uses rewards and penalties,Medium
+66,Computer Science,Artificial Intelligence,A neural network contains interconnected artificial neurons,Easy
+67,Computer Science,Artificial Intelligence,Overfitting occurs when a model learns training data too closely,Medium
+68,Computer Science,Artificial Intelligence,Cross-validation evaluates model performance across data splits,Hard
+69,Computer Science,Artificial Intelligence,Gradient descent minimizes a loss function through iterative updates,Hard
+70,Computer Science,Artificial Intelligence,Precision measures the proportion of predicted positives that are correct,Hard
+71,Computer Science,Web Development,HTML defines the structure of web pages,Easy
+72,Computer Science,Web Development,CSS controls the presentation of web pages,Easy
+73,Computer Science,Web Development,JavaScript adds interactive behavior to web pages,Easy
+74,Computer Science,Web Development,HTML elements are represented using tags,Easy
+75,Computer Science,Web Development,Responsive design adapts layouts to different screen sizes,Medium
+76,Computer Science,Web Development,REST APIs commonly use HTTP methods for resource operations,Medium
+77,Computer Science,Web Development,JSON is a lightweight data interchange format,Easy
+78,Computer Science,Web Development,The DOM represents a web document as a tree structure,Medium
+79,Computer Science,Web Development,Event bubbling propagates events from child elements toward ancestors,Hard
+80,Computer Science,Web Development,CORS controls cross-origin requests made by web browsers,Hard
+81,Computer Science,Python,Python is a programming language,Easy
