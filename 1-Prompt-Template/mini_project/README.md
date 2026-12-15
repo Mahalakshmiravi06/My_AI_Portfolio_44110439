@@ -5,6 +5,7 @@ The AI-Powered MCQ Quiz Generator is a web application that automatically create
 
 Users can upload a CSV file, select subjects, topics and difficulty levels, generate questions, take quizzes and download the generated questions.
 
+https://aiquizgenerator44110439.streamlit.app/
 ## 2. Technologies Used
 - Python
 - Streamlit
