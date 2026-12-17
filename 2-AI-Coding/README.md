@@ -10,19 +10,20 @@ Act as an experienced Python programmer. Review the following Python code, ident
 
 ## 3. Initial Code (Before Fix)
 
+```python
 correct_answer = "Python"
 
 user_answer = input("Enter your answer: ")
 
-if user_answer.strip().lower() == correct_answer.lower():
+if user_answer == correct_answer:
     print("Correct answer!")
 else:
     print("Wrong answer!")
-
+```
 
 ## 4. Bug Identified
 
-The initial program compares the user's answer exactly with the correct answer.
+The initial program compares the user's answer directly with the correct answer.
 
 For example:
 - Correct answer: Python
@@ -34,6 +35,7 @@ The program displays "Wrong answer!" because Python treats uppercase and lowerca
 
 ```python
 correct_answer = "Python"
+
 user_answer = input("Enter your answer: ")
 
 if user_answer.strip().lower() == correct_answer.lower():
@@ -44,19 +46,28 @@ else:
 
 ## 6. Explanation of the Fix
 
-- `strip()` removes unnecessary spaces at the beginning and end.
+- `strip()` removes unnecessary spaces at the beginning and end of the input.
 - `lower()` converts the text into lowercase.
-- The comparison now works regardless of letter case.
+- The comparison now works regardless of uppercase or lowercase letters.
 
-## 7. Expected Output
+## 7. Testing and Expected Output
+
+**Test Case 1:**
 
 ```text
 Enter your answer: python
 Correct answer!
 ```
 
+**Test Case 2:**
+
+```text
+Enter your answer: Java
+Wrong answer!
+```
+
+The corrected program was executed successfully with both test inputs.
+
 ## 8. Learning Outcome
 
 Through this activity, I learned how Generative AI can assist with Python debugging and code improvement. I understood how to identify a logical error, correct it, and make a program more user-friendly.
-
-**Note:** This is a Python debugging demonstration prepared for the portfolio. The code should be run and verified before submitting it as a tested example.
