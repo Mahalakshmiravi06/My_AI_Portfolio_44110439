@@ -10,15 +10,15 @@ Act as an experienced Python programmer. Review the following Python code, ident
 
 ## 3. Initial Code (Before Fix)
 
-```python
 correct_answer = "Python"
+
 user_answer = input("Enter your answer: ")
 
-if user_answer == correct_answer:
+if user_answer.strip().lower() == correct_answer.lower():
     print("Correct answer!")
 else:
     print("Wrong answer!")
-```
+
 
 ## 4. Bug Identified
 
